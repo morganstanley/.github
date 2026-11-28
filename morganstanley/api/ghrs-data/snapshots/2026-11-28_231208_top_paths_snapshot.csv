@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/morganstanley/api/tree/main/client-samples,55,33
+/morganstanley/api,53,34
+/morganstanley/api/tree/main,50,35
+/morganstanley/api/tree/main/client-samples/python/rest,35,19
+/morganstanley/api/tree/main/client-samples/python,23,15
+/morganstanley/api/tree/main/client-samples/dotnet/rest,22,12
+/morganstanley/api/pulls,14,5
+/morganstanley/api/blob/main/client-samples/python/rest/client_application.py,12,10
+/morganstanley/api/blob/main/README.md,12,6
+/morganstanley/api/blob/main/client-samples/python/rest/config-example.json,9,6
