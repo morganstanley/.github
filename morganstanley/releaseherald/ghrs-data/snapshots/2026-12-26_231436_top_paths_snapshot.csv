@@ -1,0 +1,10 @@
+url_path,views_total,views_unique
+/morganstanley/releaseherald,5,5
+/morganstanley/releaseherald/commits,3,1
+/morganstanley/releaseherald/tree/main/.github,2,2
+/morganstanley/releaseherald/blob/main/LICENSE,1,1
+/morganstanley/releaseherald/blob/main/mkdocs.yml,1,1
+/morganstanley/releaseherald/blob/main/mypy.ini,1,1
+/morganstanley/releaseherald/blob/main/pyproject.toml,1,1
+/morganstanley/releaseherald/pulse,1,1
+/morganstanley/releaseherald/tree/main/src/releaseherald,1,1
